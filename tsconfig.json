@@ -1,0 +1,13 @@
+{
+  "extends": "@tsconfig/node-ts/tsconfig.json",
+  "include": ["src/**/*"],
+  "compilerOptions": {
+    "outDir": "dist",
+    "module": "nodenext",
+    "lib": ["esnext"],
+    "strict": true,
+    "sourceMap": true,
+    "resolveJsonModule": true,
+    "forceConsistentCasingInFileNames": true
+  }
+}
